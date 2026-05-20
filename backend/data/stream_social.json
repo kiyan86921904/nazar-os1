@@ -1,0 +1,23 @@
+[
+  {
+    "id": "sig_1_1",
+    "source": "social",
+    "text": "Waterlogging on main Kashmir highway near G-10 is getting worse. Cars are submerged! #IslamabadRain",
+    "credibility": 0.92,
+    "timestamp": "2026-05-20 10:15:00 PKT"
+  },
+  {
+    "id": "sig_1_2",
+    "source": "social",
+    "text": "Heavy rain continuous for 3 hours. Our basement in G-10/4 is flooding.",
+    "credibility": 0.88,
+    "timestamp": "2026-05-20 10:18:00 PKT"
+  },
+  {
+    "id": "sig_1_3",
+    "source": "social",
+    "text": "Massive traffic jam entering G-10 due to standing water.",
+    "credibility": 0.85,
+    "timestamp": "2026-05-20 10:20:00 PKT"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "hospitals": {
+    "PIMS": {
+      "capacity_pct": 73
+    },
+    "PMC": {
+      "capacity_pct": 41
+    }
+  },
+  "power_grid": {
+    "G10_transformer": {
+      "load_pct": 91,
+      "flood_risk": true
+    }
+  },
+  "resources": {
+    "rescue_boats": 3,
+    "ambulances": 4,
+    "field_teams": 2,
+    "police_units": 5,
+    "water_tankers": 2,
+    "drones": 1
+  },
+  "vulnerability_index": {
+    "G-10": 0.61,
+    "F-7": 0.82
+  }
+}

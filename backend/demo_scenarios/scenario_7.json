@@ -1,0 +1,48 @@
+{
+  "scenario_id": 7,
+  "name": "Power Outage in E-7",
+  "crisis_type": "power_outage",
+  "location": "E-7",
+  "signals": [
+    {
+      "id": "sig_7_1",
+      "source": "social",
+      "text": "Entire E-7 sector has gone dark. No streetlights, transformer just caught fire!",
+      "credibility": 0.93,
+      "timestamp": "2026-05-20 20:00:00 PKT"
+    },
+    {
+      "id": "sig_7_2",
+      "source": "social",
+      "text": "It is way too hot for a blackout right now. 38 degrees and no AC.",
+      "credibility": 0.85,
+      "timestamp": "2026-05-20 20:10:00 PKT"
+    },
+    {
+      "id": "sig_7_3",
+      "source": "field",
+      "text": "IESCO Control: Main transmission line trip at E-7 grid station. ETA for fix unknown.",
+      "credibility": 0.99,
+      "timestamp": "2026-05-20 20:15:00 PKT"
+    },
+    {
+      "id": "sig_7_4",
+      "source": "traffic",
+      "text": "Google Routes: Intersections backed up due to dead traffic lights.",
+      "credibility": 0.88,
+      "timestamp": "2026-05-20 20:20:00 PKT",
+      "congestion_score": 0.8,
+      "blocked_routes": []
+    },
+    {
+      "id": "sig_7_5",
+      "source": "weather",
+      "text": "OpenWeather: Clear, 38\u00b0C.",
+      "credibility": 0.95,
+      "timestamp": "2026-05-20 20:00:00 PKT",
+      "temperature_c": 38.0,
+      "rainfall_mm_per_hour": 0.0,
+      "alert_level": "orange"
+    }
+  ]
+}

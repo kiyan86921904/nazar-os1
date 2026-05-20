@@ -1,0 +1,13 @@
+[
+  {
+    "id": "wea_live",
+    "source": "weather",
+    "text": "OpenWeather LIVE: Temperature: 40.66C, Rainfall: 0.0mm/hr. Alert level RED.",
+    "credibility": 0.95,
+    "timestamp": "T+0:00",
+    "location": "Sector G-10, Islamabad",
+    "temperature_c": 40.66,
+    "rainfall_mm_per_hour": 0.0,
+    "alert_level": "red"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "scenario_id": 6,
+  "name": "Industrial Fire in H-9",
+  "crisis_type": "fire",
+  "location": "H-9",
+  "signals": [
+    {
+      "id": "sig_6_1",
+      "source": "social",
+      "text": "Huge plumes of black smoke rising from H-9 market area! #IslamabadFire",
+      "credibility": 0.95,
+      "timestamp": "2026-05-20 15:00:00 PKT"
+    },
+    {
+      "id": "sig_6_2",
+      "source": "social",
+      "text": "Heard a loud bang before the fire started. Looks like a warehouse.",
+      "credibility": 0.88,
+      "timestamp": "2026-05-20 15:05:00 PKT"
+    },
+    {
+      "id": "sig_6_3",
+      "source": "traffic",
+      "text": "Google Routes: Traffic diverted around H-9 market.",
+      "credibility": 0.99,
+      "timestamp": "2026-05-20 15:10:00 PKT",
+      "congestion_score": 0.7,
+      "blocked_routes": [
+        "H-9 Market Road"
+      ]
+    },
+    {
+      "id": "sig_6_4",
+      "source": "weather",
+      "text": "OpenWeather: Wind speed 25km/h blowing North-East. Dry conditions.",
+      "credibility": 0.98,
+      "timestamp": "2026-05-20 15:00:00 PKT",
+      "temperature_c": 32.0,
+      "rainfall_mm_per_hour": 0.0,
+      "alert_level": "orange"
+    },
+    {
+      "id": "sig_6_5",
+      "source": "field",
+      "text": "Fire Dept: Multi-alarm fire at chemical storage depot in H-9. Requesting hazmat units.",
+      "credibility": 0.99,
+      "timestamp": "2026-05-20 15:15:00 PKT"
+    }
+  ]
+}

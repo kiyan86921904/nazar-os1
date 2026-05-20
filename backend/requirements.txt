@@ -1,0 +1,13 @@
+# NAZAR OS Backend Dependencies
+pydantic
+fastapi
+uvicorn
+requests>=2.31.0
+google-cloud-vision
+google-cloud-translate
+newspaper3k
+httpx
+beautifulsoup4
+lxml
+lxml_html_clean
+groq

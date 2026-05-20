@@ -1,0 +1,13 @@
+[
+  {
+    "id": "sig_1_5",
+    "source": "traffic",
+    "text": "Google Routes: congestion=0.85 near G-10 Markaz.",
+    "credibility": 0.95,
+    "timestamp": "2026-05-20 10:20:00 PKT",
+    "congestion_score": 0.85,
+    "blocked_routes": [
+      "Kashmir Highway"
+    ]
+  }
+]

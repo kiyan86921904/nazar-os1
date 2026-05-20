@@ -1,0 +1,54 @@
+name: nazar-crisis-workflow
+description: End-to-end crisis intelligence pipeline orchestrated by Antigravity.
+
+steps:
+  - name: fusion
+    skill: signal-fusion
+    params:
+      data_dir: "./backend/data"
+  - name: advocate
+    skill: devils-advocate
+    depends_on: fusion
+    params:
+      hypothesis: "{{ fusion.hypotheses[0] }}"
+  - name: council
+    skill: resolution-council
+    depends_on: advocate
+    params:
+      hypotheses: "{{ fusion.hypotheses }}"
+      city_state: "./backend/data/city_state.json"
+  - name: resources
+    skill: resource-arbitration
+    depends_on: council
+    params:
+      crises: "{{ fusion.hypotheses }}"
+      resources: "{{ city_state.resources }}"
+      ethics_conditions: "{{ council.conditions }}"
+  - name: cascade
+    skill: cascade-prediction
+    depends_on: council
+    params:
+      crisis: "{{ fusion.hypotheses[0] }}"
+      city_state: "./backend/data/city_state.json"
+  - name: ethics
+    skill: ethics-fairness
+    depends_on: resources
+    params:
+      allocation: "{{ resources.allocations }}"
+      city_state: "./backend/data/city_state.json"
+  - name: correction
+    skill: correction-retraction
+    depends_on: ethics
+    params:
+      original_hypothesis: "{{ fusion.hypotheses[0] }}"
+      field_report: "./backend/data/stream_field.json"
+      current_allocation: "{{ resources.allocations.get('G-10', {}) }}"
+  - name: learning
+    skill: post-incident-learning
+    depends_on: correction
+    params:
+      incident_id: "G10-001"
+      original_classification: "urban_flood"
+      final_classification: "water_main_burst"
+      confidence_timeline: "./backend/data/confidence_timeline.json"
+      time_to_correct_seconds: 347

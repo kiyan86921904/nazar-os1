@@ -1,0 +1,48 @@
+{
+  "scenario_id": 2,
+  "name": "Extreme Heatwave in F-7",
+  "crisis_type": "heatwave",
+  "location": "F-7",
+  "signals": [
+    {
+      "id": "sig_2_1",
+      "source": "weather",
+      "text": "OpenWeather: Temperature peaking at 46\u00b0C, Humidity 45%. RealFeel 51\u00b0C.",
+      "credibility": 0.99,
+      "timestamp": "2026-05-20 13:00:00 PKT",
+      "temperature_c": 46.0,
+      "rainfall_mm_per_hour": 0.0,
+      "alert_level": "red"
+    },
+    {
+      "id": "sig_2_2",
+      "source": "social",
+      "text": "Power is out again in F-7! We are baking inside. ACs are useless. #Heatwave",
+      "credibility": 0.89,
+      "timestamp": "2026-05-20 13:10:00 PKT"
+    },
+    {
+      "id": "sig_2_3",
+      "source": "social",
+      "text": "Saw two people faint near Jinnah Super market. Call ambulances!",
+      "credibility": 0.86,
+      "timestamp": "2026-05-20 13:25:00 PKT"
+    },
+    {
+      "id": "sig_2_4",
+      "source": "field",
+      "text": "Patrol Unit 4: Multiple heat exhaustion cases reported at F-7 Markaz. Requesting medical backup.",
+      "credibility": 0.96,
+      "timestamp": "2026-05-20 13:30:00 PKT"
+    },
+    {
+      "id": "sig_2_5",
+      "source": "traffic",
+      "text": "Traffic normal, but pedestrian footfall down 80%.",
+      "credibility": 0.9,
+      "timestamp": "2026-05-20 13:35:00 PKT",
+      "congestion_score": 0.3,
+      "blocked_routes": []
+    }
+  ]
+}

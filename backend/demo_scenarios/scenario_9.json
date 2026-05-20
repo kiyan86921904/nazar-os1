@@ -1,0 +1,51 @@
+{
+  "scenario_id": 9,
+  "name": "Multi-Vehicle Pileup in Faizabad",
+  "crisis_type": "traffic_accident",
+  "location": "Faizabad",
+  "signals": [
+    {
+      "id": "sig_9_1",
+      "source": "social",
+      "text": "Horrific accident on Faizabad bridge. A tanker truck crashed into multiple cars! Fire everywhere.",
+      "credibility": 0.91,
+      "timestamp": "2026-05-20 11:00:00 PKT"
+    },
+    {
+      "id": "sig_9_2",
+      "source": "traffic",
+      "text": "Google Routes: Complete standstill. Congestion score 1.0 spanning 3 kilometers.",
+      "credibility": 0.98,
+      "timestamp": "2026-05-20 11:05:00 PKT",
+      "congestion_score": 1.0,
+      "blocked_routes": [
+        "Faizabad Bridge",
+        "Murree Road"
+      ]
+    },
+    {
+      "id": "sig_9_3",
+      "source": "field",
+      "text": "Traffic Police: Confirmed multi-vehicle pileup involving a fuel carrier. High risk of explosion. Casualties estimated >15.",
+      "credibility": 0.99,
+      "timestamp": "2026-05-20 11:10:00 PKT"
+    },
+    {
+      "id": "sig_9_4",
+      "source": "weather",
+      "text": "OpenWeather: Clear skies.",
+      "credibility": 0.95,
+      "timestamp": "2026-05-20 11:00:00 PKT",
+      "temperature_c": 28.0,
+      "rainfall_mm_per_hour": 0.0,
+      "alert_level": "green"
+    },
+    {
+      "id": "sig_9_5",
+      "source": "social",
+      "text": "Ambulances can't get through the traffic jam! People are trapped.",
+      "credibility": 0.88,
+      "timestamp": "2026-05-20 11:15:00 PKT"
+    }
+  ]
+}

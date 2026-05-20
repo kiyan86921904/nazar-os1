@@ -1,0 +1,50 @@
+{
+  "scenario_id": 3,
+  "name": "6.2 Magnitude Earthquake in I-8",
+  "crisis_type": "earthquake",
+  "location": "I-8",
+  "signals": [
+    {
+      "id": "sig_3_1",
+      "source": "social",
+      "text": "Huge tremors felt in I-8! Buildings were swaying wildly. #EarthquakePK",
+      "credibility": 0.94,
+      "timestamp": "2026-05-20 02:14:00 PKT"
+    },
+    {
+      "id": "sig_3_2",
+      "source": "social",
+      "text": "Wall collapsed in I-8 Markaz. People are running outside in panic.",
+      "credibility": 0.88,
+      "timestamp": "2026-05-20 02:16:00 PKT"
+    },
+    {
+      "id": "sig_3_3",
+      "source": "field",
+      "text": "Seismic Node: Confirmed 6.2 magnitude, depth 10km, epicenter 15km North of Islamabad.",
+      "credibility": 0.99,
+      "timestamp": "2026-05-20 02:15:00 PKT"
+    },
+    {
+      "id": "sig_3_4",
+      "source": "traffic",
+      "text": "Google Routes: Gridlock on I-8 interchange as residents attempt to evacuate.",
+      "credibility": 0.91,
+      "timestamp": "2026-05-20 02:20:00 PKT",
+      "congestion_score": 0.9,
+      "blocked_routes": [
+        "I-8 Interchange"
+      ]
+    },
+    {
+      "id": "sig_3_5",
+      "source": "weather",
+      "text": "OpenWeather: Clear night, 22C.",
+      "credibility": 0.95,
+      "timestamp": "2026-05-20 02:00:00 PKT",
+      "temperature_c": 22.0,
+      "rainfall_mm_per_hour": 0.0,
+      "alert_level": "green"
+    }
+  ]
+}

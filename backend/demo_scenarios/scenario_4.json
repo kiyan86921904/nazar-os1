@@ -1,0 +1,50 @@
+{
+  "scenario_id": 4,
+  "name": "Catastrophic Water Main Burst in Blue Area",
+  "crisis_type": "water_main_burst",
+  "location": "Blue Area",
+  "signals": [
+    {
+      "id": "sig_4_1",
+      "source": "social",
+      "text": "A massive geyser just erupted in Blue Area near Centaurus! The road is flooding fast.",
+      "credibility": 0.91,
+      "timestamp": "2026-05-20 08:30:00 PKT"
+    },
+    {
+      "id": "sig_4_2",
+      "source": "social",
+      "text": "Water is entering the basement parking. Cars are getting stuck.",
+      "credibility": 0.88,
+      "timestamp": "2026-05-20 08:35:00 PKT"
+    },
+    {
+      "id": "sig_4_3",
+      "source": "traffic",
+      "text": "Google Routes: Complete gridlock (1.0 congestion) on Jinnah Avenue.",
+      "credibility": 0.95,
+      "timestamp": "2026-05-20 08:40:00 PKT",
+      "congestion_score": 1.0,
+      "blocked_routes": [
+        "Jinnah Avenue"
+      ]
+    },
+    {
+      "id": "sig_4_4",
+      "source": "field",
+      "text": "CDA Patrol: 48-inch main supply line ruptured. Severe structural threat to adjacent road surface.",
+      "credibility": 0.98,
+      "timestamp": "2026-05-20 08:42:00 PKT"
+    },
+    {
+      "id": "sig_4_5",
+      "source": "weather",
+      "text": "OpenWeather: Clear skies, no rainfall.",
+      "credibility": 0.99,
+      "timestamp": "2026-05-20 08:30:00 PKT",
+      "temperature_c": 28.0,
+      "rainfall_mm_per_hour": 0.0,
+      "alert_level": "green"
+    }
+  ]
+}

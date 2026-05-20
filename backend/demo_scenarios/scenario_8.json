@@ -1,0 +1,50 @@
+{
+  "scenario_id": 8,
+  "name": "Toxic Gas Leak in D-12",
+  "crisis_type": "gas_leak",
+  "location": "D-12",
+  "signals": [
+    {
+      "id": "sig_8_1",
+      "source": "social",
+      "text": "Strong smell of rotten eggs across D-12. Several neighbors complaining of nausea.",
+      "credibility": 0.9,
+      "timestamp": "2026-05-20 18:00:00 PKT"
+    },
+    {
+      "id": "sig_8_2",
+      "source": "social",
+      "text": "My eyes are burning! What is in the air in D-12?",
+      "credibility": 0.85,
+      "timestamp": "2026-05-20 18:05:00 PKT"
+    },
+    {
+      "id": "sig_8_3",
+      "source": "field",
+      "text": "SNGPL Patrol: Confirmed pressure drop in main distribution line serving D-12. Suspected major rupture.",
+      "credibility": 0.97,
+      "timestamp": "2026-05-20 18:15:00 PKT"
+    },
+    {
+      "id": "sig_8_4",
+      "source": "weather",
+      "text": "OpenWeather: Wind speed 10km/h, stagnant air mass.",
+      "credibility": 0.95,
+      "timestamp": "2026-05-20 18:00:00 PKT",
+      "temperature_c": 26.0,
+      "rainfall_mm_per_hour": 0.0,
+      "alert_level": "orange"
+    },
+    {
+      "id": "sig_8_5",
+      "source": "traffic",
+      "text": "Google Routes: Traffic rerouted around D-12 Markaz.",
+      "credibility": 0.8,
+      "timestamp": "2026-05-20 18:10:00 PKT",
+      "congestion_score": 0.6,
+      "blocked_routes": [
+        "D-12 Markaz"
+      ]
+    }
+  ]
+}

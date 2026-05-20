@@ -1,0 +1,57 @@
+{
+  "scenario_id": 1,
+  "name": "Flash Flood in G-10",
+  "crisis_type": "flood",
+  "location": "G-10",
+  "signals": [
+    {
+      "id": "sig_1_1",
+      "source": "social",
+      "text": "Waterlogging on main Kashmir highway near G-10 is getting worse. Cars are submerged! #IslamabadRain",
+      "credibility": 0.92,
+      "timestamp": "2026-05-20 10:15:00 PKT"
+    },
+    {
+      "id": "sig_1_2",
+      "source": "social",
+      "text": "Heavy rain continuous for 3 hours. Our basement in G-10/4 is flooding.",
+      "credibility": 0.88,
+      "timestamp": "2026-05-20 10:18:00 PKT"
+    },
+    {
+      "id": "sig_1_3",
+      "source": "social",
+      "text": "Massive traffic jam entering G-10 due to standing water.",
+      "credibility": 0.85,
+      "timestamp": "2026-05-20 10:20:00 PKT"
+    },
+    {
+      "id": "sig_1_4",
+      "source": "weather",
+      "text": "OpenWeather: Rainfall rate 45mm/hr in G-10 vicinity. Temp 25C.",
+      "credibility": 0.98,
+      "timestamp": "2026-05-20 10:10:00 PKT",
+      "temperature_c": 25.0,
+      "rainfall_mm_per_hour": 45.0,
+      "alert_level": "red"
+    },
+    {
+      "id": "sig_1_5",
+      "source": "traffic",
+      "text": "Google Routes: congestion=0.85 near G-10 Markaz.",
+      "credibility": 0.95,
+      "timestamp": "2026-05-20 10:20:00 PKT",
+      "congestion_score": 0.85,
+      "blocked_routes": [
+        "Kashmir Highway"
+      ]
+    },
+    {
+      "id": "sig_1_6",
+      "source": "field",
+      "text": "Citizen Ground Sentinel: Visual confirmation of 3 submerged vehicles at G-10 markaz intersection.",
+      "credibility": 0.95,
+      "timestamp": "2026-05-20 10:22:00 PKT"
+    }
+  ]
+}

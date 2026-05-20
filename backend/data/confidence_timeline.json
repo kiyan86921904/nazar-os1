@@ -1,0 +1,32 @@
+[
+  {
+    "time": "T+0:00",
+    "value": 71,
+    "reason": "Initial social signal cluster detected in G-10. Urban flood hypothesis formed."
+  },
+  {
+    "time": "T+1:30",
+    "value": 78,
+    "reason": "Weather stream confirms heavy rainfall (42mm/hr). Congestion data corroborates blocked routes."
+  },
+  {
+    "time": "T+3:00",
+    "value": 86,
+    "reason": "Signal velocity peaks. Multiple independent sources from G-10/1, G-10/2, G-10/4 align."
+  },
+  {
+    "time": "T+4:15",
+    "value": 42,
+    "reason": "First contradicting social signal (sig_005) received. Pipe burst alternative hypothesis triggered."
+  },
+  {
+    "time": "T+4:30",
+    "value": 9,
+    "reason": "Field Team Alpha (credibility=1.0) confirms water main burst. No surface flooding observed."
+  },
+  {
+    "time": "T+5:00",
+    "value": 5,
+    "reason": "Urban flood hypothesis retired. water_main_burst reclassified as primary crisis type."
+  }
+]

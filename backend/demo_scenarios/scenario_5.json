@@ -1,0 +1,50 @@
+{
+  "scenario_id": 5,
+  "name": "Landslide Threat in Margalla Hills (D-12)",
+  "crisis_type": "landslide",
+  "location": "D-12",
+  "signals": [
+    {
+      "id": "sig_5_1",
+      "source": "weather",
+      "text": "OpenWeather: 120mm cumulative rainfall over 48 hours.",
+      "credibility": 0.99,
+      "timestamp": "2026-05-20 06:00:00 PKT",
+      "temperature_c": 20.0,
+      "rainfall_mm_per_hour": 15.0,
+      "alert_level": "red"
+    },
+    {
+      "id": "sig_5_2",
+      "source": "social",
+      "text": "Rocks are falling on Margalla Road near D-12. The hillside looks unstable.",
+      "credibility": 0.85,
+      "timestamp": "2026-05-20 07:15:00 PKT"
+    },
+    {
+      "id": "sig_5_3",
+      "source": "social",
+      "text": "Half the road is blocked by mud! Be careful driving to D-12.",
+      "credibility": 0.89,
+      "timestamp": "2026-05-20 07:30:00 PKT"
+    },
+    {
+      "id": "sig_5_4",
+      "source": "field",
+      "text": "Forestry Dept: Significant soil supersaturation and minor slips observed at D-12 bordering Margalla hills.",
+      "credibility": 0.95,
+      "timestamp": "2026-05-20 07:45:00 PKT"
+    },
+    {
+      "id": "sig_5_5",
+      "source": "traffic",
+      "text": "Google Routes: Road closures reported on Northern strip of D-12.",
+      "credibility": 0.92,
+      "timestamp": "2026-05-20 07:50:00 PKT",
+      "congestion_score": 0.95,
+      "blocked_routes": [
+        "Margalla Road D-12"
+      ]
+    }
+  ]
+}
